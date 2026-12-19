@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://laysiakas.github.io/atpazink-nato/sitemap.xml
+Sitemap: https://atpazink.laysiakas.com/sitemap.xml
